@@ -11,6 +11,7 @@ Alper Ağaoğlu'nun Windows ve Android uygulamalarının indirme dosyaları. Kay
 | Sudoku (Android) | [sudoku.apk](https://github.com/alperagaoglu61/indirmeler/releases/download/sudoku/sudoku.apk) |
 | Zar Atma (Android) | [ZarAt.apk](https://github.com/alperagaoglu61/indirmeler/releases/download/zar-atma/ZarAt.apk) |
 | Satranç (Android) | [SATRANC.apk](https://github.com/alperagaoglu61/indirmeler/releases/download/satranc/SATRANC.apk) |
+| XOX (Android) | [XOX.apk](https://github.com/alperagaoglu61/indirmeler/releases/download/xox/XOX.apk) |
 
 Exe dosyaları imzasız olduğu için Windows ilk açılışta uyarı gösterebilir.
 
