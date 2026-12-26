@@ -10,6 +10,7 @@ Alper Ağaoğlu'nun Windows ve Android uygulamalarının indirme dosyaları. Kay
 | Blok Bam ! (Android) | [blokbam.apk](https://github.com/alperagaoglu61/indirmeler/releases/download/blok-bam/blokbam.apk) |
 | Sudoku (Android) | [sudoku.apk](https://github.com/alperagaoglu61/indirmeler/releases/download/sudoku/sudoku.apk) |
 | Zar Atma (Android) | [ZarAt.apk](https://github.com/alperagaoglu61/indirmeler/releases/download/zar-atma/ZarAt.apk) |
+| Satranç (Android) | [SATRANC.apk](https://github.com/alperagaoglu61/indirmeler/releases/download/satranc/SATRANC.apk) |
 
 Exe dosyaları imzasız olduğu için Windows ilk açılışta uyarı gösterebilir.
 
