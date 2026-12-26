@@ -5,6 +5,8 @@ Alper Ağaoğlu'nun Windows uygulamalarının indirme dosyaları. Kaynak kod iç
 | Uygulama | İndir |
 | --- | --- |
 | Medya İndir | [Medya-Indir.exe](https://github.com/alperagaoglu61/indirmeler/releases/download/medya-indir/Medya-Indir.exe) |
+| Uygulama Mağazası | [UygulamaMagazasi.exe](https://github.com/alperagaoglu61/indirmeler/releases/download/uygulama-magazasi/UygulamaMagazasi.exe) |
+| Windows Optimizasyon | [Windows-Optimizasyon.exe](https://github.com/alperagaoglu61/indirmeler/releases/download/windows-optimizasyon/Windows-Optimizasyon.exe) |
 
 Exe dosyaları imzasız olduğu için Windows ilk açılışta uyarı gösterebilir.
 
