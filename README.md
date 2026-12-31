@@ -8,7 +8,7 @@ Alper Ağaoğlu'nun Windows ve Android uygulamalarının indirme dosyaları. Kay
 | Uygulama Mağazası | [UygulamaMagazasi.exe](https://github.com/alperagaoglu61/indirmeler/releases/download/uygulama-magazasi/UygulamaMagazasi.exe) |
 | Windows Optimizasyon | [Windows-Optimizasyon.exe](https://github.com/alperagaoglu61/indirmeler/releases/download/windows-optimizasyon/Windows-Optimizasyon.exe) |
 | Notlarım | [Notlarim.exe](https://github.com/alperagaoglu61/indirmeler/releases/download/notlarim/Notlarim.exe) |
-| Blok Bam ! (Android) | [blokbam.apk](https://github.com/alperagaoglu61/indirmeler/releases/download/blok-bam/blokbam.apk) |
+| BlokBam (Android) | [blokbam.apk](https://github.com/alperagaoglu61/indirmeler/releases/download/blok-bam/blokbam.apk) |
 | Sudoku (Android) | [sudoku.apk](https://github.com/alperagaoglu61/indirmeler/releases/download/sudoku/sudoku.apk) |
 | Zar Atma (Android) | [ZarAt.apk](https://github.com/alperagaoglu61/indirmeler/releases/download/zar-atma/ZarAt.apk) |
 | Satranç (Android) | [SATRANC.apk](https://github.com/alperagaoglu61/indirmeler/releases/download/satranc/SATRANC.apk) |
